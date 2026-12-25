@@ -49,23 +49,46 @@ button:hover{
 }
 
 #mainblock{ 
-    height: 90vh;
-    background-image: url('images/bg1.png');
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.5s linear;
+
 }
 
 #helloblock{
     display: flex;
     color: black;
     font-weight: bold;
-    justify-content: center;
-    margin-top: 45vh;
+    position: fixed;
+    left: 5vw;
+    transition: 1s all ease-in;
 }
 
 #navimg{
     height: 5.5vh ;
-    position: fixed;
+    position: sticky;
     left: 0;
+
+}
+
+#imgblock{
+    right: 5vw;
+    position: fixed;
+    transition: 1s all ease-in;
+}
+
+#imgblock img{
+    height: 40vh;
+    border-radius: 8px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+}
+#main2{
+    height: 1000vh;
+    transition: background-color 0.5s linear;
+
 }
