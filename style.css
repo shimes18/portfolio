@@ -52,8 +52,6 @@ button:hover{
     height: 100vh;
     display: flex;
     flex-direction: row;
-    align-items: center;
-    justify-content: center;
     transition: background-color 0.5s linear;
 
 }
@@ -64,6 +62,7 @@ button:hover{
     font-weight: bold;
     position: fixed;
     left: 5vw;
+    top: 50vh;
     transition: 1s all ease-in;
 }
 
@@ -75,13 +74,15 @@ button:hover{
 }
 
 #imgblock{
-    right: 5vw;
     position: fixed;
+    right: 5vw;
+    top: 40vh;
     transition: 1s all ease-in;
 }
 
 #imgblock img{
-    height: 40vh;
+    width: 60vw;
+    height: 30vh;
     border-radius: 8px;
     border-width: 3px;
     border-style: solid;
