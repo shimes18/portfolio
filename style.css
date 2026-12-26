@@ -60,7 +60,7 @@ button:hover{
 
 #helloblock{
     display: flex;
-    color: black;
+    color: #1E1F25;
     font-weight: bold;
     position: fixed;
     left: 5vw;
@@ -85,7 +85,7 @@ button:hover{
     border-radius: 8px;
     border-width: 3px;
     border-style: solid;
-    border-color: black;
+    border-color:#1E1F25;
 }
 #main2{
     height: 1000vh;
