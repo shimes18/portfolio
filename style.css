@@ -55,18 +55,20 @@ button:hover{
     display: flex;
     flex-direction: row;
     transition: background-color 0.5s linear;
-
+    background-color: #1E1F25;
+    color: whitesmoke;
 }
 
 #helloblock{
     display: flex;
-    color: #1E1F25;
+    color: whitesmoke;
     font-weight: bolder;
     position:fixed;
     left: 5vw;
     top: 50vh;
     transition: 1s all ease-in;
     text-transform: uppercase;
+    border: none;
 }
 
 #navimg{
@@ -92,7 +94,18 @@ button:hover{
     border-color:#1E1F25;
 }
 #main2{
-    height: 650vh;
+    height: 570vh;
     transition: background-color 0.5s linear;
     margin:0;
+}
+
+#projectsdiv{
+    height: 100vh;
+}
+
+#scrolldown{
+    position: fixed;
+    bottom: 10px;
+    left: 35%;
+    width: 700px
 }
