@@ -94,9 +94,11 @@ button:hover{
     border-color:#1E1F25;
 }
 #main2{
-    height: 570vh;
+    height: 500vh;
     transition: background-color 0.5s linear;
     margin:0;
+    background-color: #1E1F25;
+    color: whitesmoke;
 }
 
 #projectsdiv{
@@ -108,4 +110,55 @@ button:hover{
     bottom: 10px;
     left: 35%;
     width: 700px
+}
+
+.project{
+    background-color: #282A47;
+    color: #9F9F9F;
+    width: 90vw;
+    margin-left: 5vw;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 5vh;
+    font-size: 4vh;
+}
+#projectsdiv{
+    background-color: #D7B8B0;
+
+}
+
+.project img{
+    height: 20vh;
+    align-self: center;
+    margin-top: 20px;
+}
+.pimg{
+    transition: all ease-in-out 0.1s;
+
+}
+.pimg:hover{
+    transform: scale(1.1);
+}
+
+.dlink{
+    text-align: center;
+    align-self: center;
+    background-color: #282A47;
+    color: wheat;
+    border-color: wheat;
+}
+.clink{
+    text-align: center;
+    align-self: center;
+    background-color: #282A47;
+    color: wheat;
+    border-color: wheat;
+}
+
+.clink:hover , .dlink:hover{
+    background-color: wheat;
+    color: #282A47;
+    border-color: #6F8DB3;
 }

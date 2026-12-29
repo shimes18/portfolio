@@ -17,12 +17,13 @@ window.addEventListener('scroll', function(){
     if (window.scrollY > 3*blockh && window.scrollY<5*blockh){
         page3();
     }
-    if (window.scrollY > 5*blockh && window.scrollY<7*blockh){
+    if (window.scrollY >= 5*blockh && window.scrollY<7*blockh){
         page4();
     }
-    if (window.scrollY > 7*blockh && window.scrollY<9*blockh){
+    if (window.scrollY > 7*blockh && window.scrollY<8*blockh){
         page5();
     }
+
 })
 
 document.getElementById('projects').addEventListener('click', function(){
@@ -83,30 +84,35 @@ function page3(){
     main2.style.position = 'fixed';
     imgblock.style.position = 'fixed';
     document.getElementById('scrolldown').style.display='none'
-
+    scrolled=false
 }
-
+let scrolled=false
 function page4(){
-    helloblock.innerHTML = 'PROJECTS'
-    helloblock.style.fontSize= '18vw'
-    main.style.backgroundColor = '#E8F1FF'
-    helloblock.style.color = '#7CA5FF';
-    imgblock.style.right= '100vw';
-    helloblock.style.left = '0';
-    helloblock.style.top = '40vh';
-    helloblock.style.position = 'fixed';
-    main2.style.position = 'fixed';
-    imgblock.style.position = 'fixed';
-    document.getElementById('scrolldown').style.display='none'
-
+    if (!scrolled){
+        helloblock.innerHTML = 'PROJECTS'
+        helloblock.style.fontSize= '18vw'
+        main.style.backgroundColor = '#E8F1FF'
+        helloblock.style.color = '#7CA5FF';
+        imgblock.style.right= '100vw';
+        helloblock.style.left = '0';
+        helloblock.style.top = '40vh';
+        helloblock.style.position = 'fixed';
+        main2.style.position = 'fixed';
+        imgblock.style.position = 'fixed';
+        scrolled=true
+    }
+    setTimeout(()=>{
+        helloblock.style.top = ' -30vh'
+        document.getElementById('scrolldown').style.display='block'
+        main.backgroundColor='#D7B8B0'
+    },1500)
 }
 
 function page5(){
-    helloblock.style.top = ' -30vh'
-    setTimeout(()=>{
-        helloblock.style.position = 'relative';
         main2.style.position = 'relative';
         imgblock.style.position = 'relative';
         document.getElementById('scrolldown').style.display='block'
-},100)
+        document.getElementById('scrolldown').style.position='relative'
+        scrolled=false
+
 }
